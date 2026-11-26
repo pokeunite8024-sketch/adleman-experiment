@@ -1,6 +1,6 @@
 # Rivest Shamir Adleman
 
-Category: Crypto  |  Worth up to 300 points
+Category: Crypto  | 
 
 ## The challenge
 Rivest, Shamir and Adleman each added their own lock to my flag, one after another, and then went home without telling me how to open any of them.
